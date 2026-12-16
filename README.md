@@ -1,6 +1,9 @@
 # YouTube Best-Quality Downloader (Music FLAC & Video MKV)
 
-Two lightweight Python scripts powered by **yt-dlp**, **FFmpeg**, and **tqdm** to download YouTube audio and video at the highest available quality.
+> [!IMPORTANT]
+> **Educational Purpose Only:** This project is provided strictly for **educational and Python learning purposes only** (demonstrating `yt-dlp`, `FFmpeg`, and `tqdm` integration). Do not use these scripts to download copyrighted material or violate YouTube's Terms of Service. Only test or use this code on content you own, have explicit permission to download, or that is freely licensed.
+
+Two lightweight Python scripts powered by **yt-dlp**, **FFmpeg**, and **tqdm** to explore audio and video stream selection and FFmpeg post-processing in Python.
 
 ## Included Scripts
 
@@ -58,13 +61,13 @@ pip install -r requirements.txt
 ```bash
 python music_downloader.py
 ```
-Paste any YouTube video or music URL when prompted. The highest-bitrate audio stream is downloaded and converted to `.flac`.
+Paste a permitted YouTube video or music URL when prompted. The highest-bitrate audio stream is downloaded and converted to `.flac`.
 
 ### 2. Download Best-Quality Video (MKV)
 ```bash
 python video_downloader.py
 ```
-Paste any YouTube video URL when prompted. The highest-resolution video stream and best audio stream are downloaded and merged into `.mkv` (supporting VP9/AV1 + Opus without quality loss).
+Paste a permitted YouTube video URL when prompted. The highest-resolution video stream and best audio stream are downloaded and merged into `.mkv` (supporting VP9/AV1 + Opus without quality loss).
 
 ### Custom Output Directory (Optional)
 Set the `YT_DOWNLOAD_DIR` environment variable if you want files saved somewhere else:
@@ -91,6 +94,9 @@ YT_DOWNLOAD_DIR="$HOME/Downloads/YouTube" python music_downloader.py
 
 ---
 
-## Disclaimer
+## Educational Purpose & Legal Disclaimer
 
-Use these scripts responsibly and only download content you own, have permission to download, or that is licensed for offline use. Respect YouTube's Terms of Service and applicable copyright laws.
+This repository is intended **strictly for educational, research, and personal learning purposes only**.
+- Downloading videos or audio from YouTube may violate YouTube's Terms of Service unless you have explicit permission from the content owner or YouTube provides a download feature for that content.
+- Only use these scripts with content you own, hold distribution rights for, or that is in the public domain / Creative Commons.
+- The author assumes no responsibility or liability for any misuse of this code.
